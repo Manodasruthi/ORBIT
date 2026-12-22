@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230">
+<defs><radialGradient id="earth" cx=".27" cy=".1" r=".86"><stop stop-color="#416f96"/><stop offset=".65" stop-color="#152944"/><stop offset="1" stop-color="#091222"/></radialGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#344158"/></pattern></defs>
+<rect width="1100" height="230" fill="#091222"/><rect width="1100" height="230" fill="url(#grid)"/>
+<circle cx="897" cy="246" r="194" fill="url(#earth)" stroke="#74aaff" stroke-width="2"/>
+<g transform="rotate(-17 865 130)" fill="none" stroke="#8befbd"><ellipse cx="865" cy="130" rx="283" ry="56"/><circle cx="778" cy="77" r="15"/><circle cx="778" cy="77" r="6" fill="#8befbd"/></g>
+<g font-family="monospace" font-size="16" fill="#8befbd" letter-spacing="3"><text x="48" y="46">PIXEL PROGRAMMERS  /  SIM 01</text><text x="44" y="144" fill="#f0f6ff" font-family="sans-serif" font-weight="bold" font-size="100" letter-spacing="14">ORBIT</text><text x="48" y="193" fill="#b9cce5">SATELLITE RECOVERY SIMULATOR</text><text x="696" y="96">AURORA-01</text></g></svg>
